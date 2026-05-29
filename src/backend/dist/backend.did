@@ -1,0 +1,816 @@
+type _ImmutableObjectStorageRefillResult = 
+ record {
+   success: opt bool;
+   topped_up_amount: opt nat;
+ };
+type _ImmutableObjectStorageRefillInformation = record {
+                                                  proposed_top_up_amount:
+                                                   opt nat;};
+type _ImmutableObjectStorageCreateCertificateResult = 
+ record {
+   blob_hash: text;
+   method: text;
+ };
+type VisitorStats = 
+ record {
+   online: nat;
+   thisMonth: nat;
+   thisWeek: nat;
+   thisYear: nat;
+   today: nat;
+   total: nat;
+   yesterday: nat;
+ };
+type VehicleSpecTabData = 
+ record {
+   rows: vec VehicleSpecRowData;
+   tab: VehicleSpecTab;
+ };
+type VehicleSpecTab = 
+ record {
+   createdAt: int;
+   headerId: text;
+   id: text;
+   isDefaultOpen: bool;
+   name: text;
+   sortOrder: nat;
+ };
+type VehicleSpecRowData = 
+ record {
+   cells: vec VehicleSpecCell;
+   row: VehicleSpecRow;
+ };
+type VehicleSpecRow = 
+ record {
+   createdAt: int;
+   id: text;
+   rowLabel: text;
+   sortOrder: nat;
+   tabId: text;
+ };
+type VehicleSpecHeader = 
+ record {
+   createdAt: int;
+   id: text;
+   title: text;
+   updatedAt: int;
+   vehicleId: text;
+ };
+type VehicleSpecData = 
+ record {
+   columns: vec VehicleSpecColumn;
+   header: VehicleSpecHeader;
+   tabs: vec VehicleSpecTabData;
+ };
+type VehicleSpecColumn = 
+ record {
+   createdAt: int;
+   headerId: text;
+   id: text;
+   name: text;
+   sortOrder: nat;
+ };
+type VehicleSpecCell = 
+ record {
+   colspan: nat;
+   columnId: text;
+   createdAt: int;
+   id: text;
+   rowId: text;
+   value: text;
+ };
+type UserRole__1 = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type UserRole = 
+ variant {
+   admin;
+   super_admin;
+ };
+type User = 
+ record {
+   createdAt: int;
+   id: nat;
+   principalId: text;
+   role: UserRole;
+ };
+type TrendEntry = 
+ record {
+   count: nat;
+   date: text;
+ };
+type Testimonial = 
+ record {
+   city: text;
+   content: text;
+   createdAt: int;
+   displayOrder: nat;
+   id: nat;
+   isActive: bool;
+   name: text;
+   photoId: opt text;
+   purchaseDate: text;
+   rating: nat;
+   vehicle: text;
+ };
+type SocialPlatform = 
+ variant {
+   facebook;
+   instagram;
+   tiktok;
+   twitter;
+   youtube;
+ };
+type SocialLink = 
+ record {
+   id: nat;
+   platform: SocialPlatform;
+   url: text;
+ };
+type SiteSettings = 
+ record {
+   aboutDescription: text;
+   aboutTitle: text;
+   address: text;
+   email: text;
+   footerAbout: text;
+   phone: text;
+   runningText: text;
+   siteName: text;
+   whatsapp: text;
+   workingHours: text;
+ };
+type SiteLogo = 
+ record {
+   id: nat;
+   logoType: LogoType;
+   mediaId: opt text;
+ };
+type SeoMeta = 
+ record {
+   canonicalUrl: text;
+   entityId: nat;
+   entityType: text;
+   id: nat;
+   metaDescription: text;
+   metaKeywords: text;
+   metaTitle: text;
+   ogImageId: opt text;
+ };
+type SalesProfile = 
+ record {
+   name: text;
+   photoId: opt text;
+ };
+type Promo = 
+ record {
+   bannerId: opt text;
+   createdAt: int;
+   description: text;
+   displayOrder: nat;
+   endDate: int;
+   id: nat;
+   isActive: bool;
+   slug: text;
+   startDate: int;
+   title: text;
+   updatedAt: int;
+ };
+type PageViewEntry = 
+ record {
+   page: text;
+   views: nat;
+ };
+type MmksiVariantColor = 
+ record {
+   carImageId: opt text;
+   colorName: text;
+   id: nat;
+   price: nat;
+   swatchImageId: opt text;
+   variantId: nat;
+ };
+type MmksiVariant = 
+ record {
+   displayOrder: nat;
+   id: nat;
+   isPremium: bool;
+   name: text;
+   price: nat;
+   productId: nat;
+   thumbnailId: opt text;
+ };
+type MmksiSpec = 
+ record {
+   displayOrder: nat;
+   id: nat;
+   productId: nat;
+   specKey: text;
+   specValue: text;
+ };
+type MmksiProduct = 
+ record {
+   brochureId: opt text;
+   category: MmksiCategory;
+   createdAt: int;
+   description: text;
+   displayOrder: nat;
+   heroMediaId: opt text;
+   heroType: HeroType;
+   id: nat;
+   isActive: bool;
+   name: text;
+   slug: text;
+   titleImageId: opt text;
+   updatedAt: int;
+ };
+type MmksiFootnote = 
+ record {
+   displayOrder: nat;
+   id: nat;
+   note: text;
+   productId: nat;
+ };
+type MmksiFeatureImage = 
+ record {
+   description: text;
+   displayOrder: nat;
+   id: nat;
+   imageId: opt text;
+   productId: nat;
+   title: text;
+ };
+type MmksiCategory = 
+ variant {
+   commercial;
+   passenger;
+ };
+type MmksiAfterSaleImage = 
+ record {
+   id: nat;
+   imageId: opt text;
+   productId: nat;
+   slot: nat;
+ };
+type MediaAsset = 
+ record {
+   createdAt: int;
+   fileName: text;
+   fileSize: nat;
+   fileType: FileType;
+   fileUrl: text;
+   id: nat;
+ };
+type LogoType = 
+ variant {
+   adminLogin;
+   favicon;
+   footer;
+   main;
+   navbarFuso;
+   navbarMmksi;
+ };
+type LeadSource = 
+ variant {
+   cta;
+   kontak;
+   simulasi;
+ };
+type Lead = 
+ record {
+   address: text;
+   createdAt: int;
+   dp: opt nat;
+   email: text;
+   id: nat;
+   message: opt text;
+   name: text;
+   otr: opt nat;
+   phone: text;
+   source: LeadSource;
+   tenor: opt nat;
+   vehicle: text;
+   vehicleContext: opt text;
+ };
+type HomepageSlider = 
+ record {
+   displayOrder: nat;
+   id: nat;
+   mediaId: opt text;
+   subtitle: text;
+   title: text;
+ };
+type HeroType = 
+ variant {
+   image;
+   video;
+ };
+type HeroSettings = 
+ record {
+   fusoHeroId: opt text;
+   fusoLightDutyHeroId: opt text;
+   fusoMediumDutyHeroId: opt text;
+   fusoTractorHeadHeroId: opt text;
+   heroVideoId: opt text;
+   mmksiCatalogHeroId: opt text;
+   promoHeroImageUrl: opt text;
+ };
+type FusoSpecTabData = 
+ record {
+   groups: vec FusoSpecGroupData;
+   id: nat;
+   sortOrder: nat;
+   tabIcon: text;
+   tabLabel: text;
+ };
+type FusoSpecTab = 
+ record {
+   createdAt: int;
+   id: nat;
+   sortOrder: nat;
+   tabIcon: text;
+   tabLabel: text;
+   updatedAt: int;
+   vehicleId: nat;
+ };
+type FusoSpecRowData = 
+ record {
+   cells: vec FusoSpecCellData;
+   id: nat;
+   rowType: text;
+   sortOrder: nat;
+ };
+type FusoSpecRow = 
+ record {
+   groupId: nat;
+   id: nat;
+   rowType: text;
+   sortOrder: nat;
+ };
+type FusoSpecGroupData = 
+ record {
+   groupIcon: text;
+   groupLabel: text;
+   id: nat;
+   isDefaultOpen: bool;
+   rows: vec FusoSpecRowData;
+   sortOrder: nat;
+ };
+type FusoSpecGroup = 
+ record {
+   createdAt: int;
+   groupIcon: text;
+   groupLabel: text;
+   id: nat;
+   isDefaultOpen: bool;
+   sortOrder: nat;
+   tabId: nat;
+   updatedAt: int;
+ };
+type FusoSpecData = 
+ record {
+   tabs: vec FusoSpecTabData;
+   vehicleId: nat;
+ };
+type FusoSpecCellData = 
+ record {
+   cellContent: text;
+   cellType: text;
+   id: nat;
+   isPrice: bool;
+   priceNote: text;
+   sortOrder: nat;
+ };
+type FusoSpecCell = 
+ record {
+   cellContent: text;
+   cellType: text;
+   id: nat;
+   isPrice: bool;
+   priceNote: text;
+   rowId: nat;
+   sortOrder: nat;
+ };
+type FusoSpec = 
+ record {
+   displayOrder: nat;
+   id: nat;
+   productId: nat;
+   specKey: text;
+   specValue: text;
+ };
+type FusoProduct = 
+ record {
+   brochureId: opt text;
+   category: FusoCategory;
+   createdAt: int;
+   description: text;
+   displayOrder: nat;
+   heroImageId: opt text;
+   id: nat;
+   isActive: bool;
+   mainImageId: opt text;
+   name: text;
+   priceChassisMin: opt nat;
+   slug: text;
+   subcategory: text;
+   updatedAt: int;
+ };
+type FusoImageType = 
+ variant {
+   cabin;
+   chassis;
+   karoseri;
+ };
+type FusoImage = 
+ record {
+   description: text;
+   displayOrder: nat;
+   id: nat;
+   imageType: FusoImageType;
+   mediaId: opt text;
+   productId: nat;
+   title: text;
+ };
+type FusoCategory = 
+ variant {
+   light_duty;
+   medium_duty;
+   tractor_head;
+ };
+type FileType = 
+ variant {
+   image;
+   pdf;
+   video;
+ };
+type CreditSettings = 
+ record {
+   adminFee: nat;
+   footnotes: vec text;
+   insuranceRate: float64;
+   interestRate: float64;
+   provisionRate: float64;
+ };
+type CreditRequirement = 
+ record {
+   id: nat;
+   items: vec text;
+   title: text;
+ };
+type CommentReport = 
+ record {
+   commentId: nat;
+   createdAt: int;
+   id: nat;
+   reason: text;
+ };
+type BlogPost = 
+ record {
+   author: text;
+   categoryId: nat;
+   content: text;
+   coverId: opt text;
+   createdAt: int;
+   displayOrder: nat;
+   id: nat;
+   isActive: bool;
+   slug: text;
+   summary: text;
+   title: text;
+   updatedAt: int;
+ };
+type BlogComment = 
+ record {
+   content: text;
+   createdAt: int;
+   email: text;
+   id: nat;
+   isApproved: bool;
+   isDeleted: bool;
+   level: nat;
+   likeCount: nat;
+   name: text;
+   parentId: opt nat;
+   postId: nat;
+ };
+type BlogCategory = 
+ record {
+   id: nat;
+   name: text;
+   slug: text;
+ };
+type AnalyticsEventType = 
+ variant {
+   form_submit;
+   whatsapp_click;
+ };
+service : {
+  _immutableObjectStorageBlobsAreLive: (hashes: vec blob) -> (vec bool) query;
+  _immutableObjectStorageBlobsToDelete: () -> (vec blob) query;
+  _immutableObjectStorageConfirmBlobDeletion: (blobs: vec blob) -> ();
+  _immutableObjectStorageCreateCertificate: (blobHash: text) ->
+   (_ImmutableObjectStorageCreateCertificateResult);
+  _immutableObjectStorageRefillCashier: (refillInformation:
+   opt _ImmutableObjectStorageRefillInformation) ->
+   (_ImmutableObjectStorageRefillResult);
+  _immutableObjectStorageUpdateGatewayPrincipals: () -> ();
+  _initializeAccessControl: () -> ();
+  addBlogCategory: (name: text, slug: text) -> (BlogCategory);
+  addBlogComment: (postId: nat, parentId: opt nat, name: text, email: 
+   text, content: text) -> (BlogComment);
+  addBlogPost: (title: text, slug: text, categoryId: nat, author: text,
+   summary: text, content: text, coverId: opt text, isActive: bool,
+   displayOrder: nat) -> (BlogPost);
+  addCreditRequirement: (title: text, items: vec text) -> (CreditRequirement);
+  addFusoImage: (productId: nat, imageType: FusoImageType, title: text,
+   description: text, mediaId: opt text, displayOrder: nat) -> (FusoImage);
+  addFusoProduct: (name: text, slug: text, category: FusoCategory,
+   subcategory: text, priceChassisMin: opt nat, description: text,
+   heroImageId: opt text, mainImageId: opt text, brochureId: opt text,
+   isActive: bool, displayOrder: nat) -> (FusoProduct);
+  addFusoSpec: (productId: nat, specKey: text, specValue: text, displayOrder:
+   nat) -> (FusoSpec);
+  addFusoSpecCell: (rowId: nat, cellType: text, cellContent: text, isPrice:
+   bool, priceNote: text, sortOrder: nat) -> (FusoSpecCell);
+  addFusoSpecRow: (groupId: nat, rowType: text, sortOrder: nat) ->
+   (FusoSpecRow);
+  addHomepageSlider: (title: text, subtitle: text, mediaId: opt text,
+   displayOrder: nat) -> (HomepageSlider);
+  addLead: (name: text, address: text, phone: text, email: text, vehicle:
+   text, otr: opt nat, dp: opt nat, tenor: opt nat, source: LeadSource,
+   message: opt text, vehicleContext: opt text) -> (Lead);
+  addMediaAsset: (fileName: text, fileUrl: text, fileType: FileType,
+   fileSize: nat) -> (MediaAsset);
+  addMmksiFeatureImage: (productId: nat, imageId: opt text, title: text,
+   description: text, displayOrder: nat) -> (MmksiFeatureImage);
+  addMmksiFootnote: (productId: nat, note: text, displayOrder: nat) ->
+   (MmksiFootnote);
+  addMmksiProduct: (name: text, slug: text, category: MmksiCategory,
+   description: text, heroType: HeroType, heroMediaId: opt text,
+   titleImageId: opt text, brochureId: opt text, isActive: bool,
+   displayOrder: nat) -> (MmksiProduct);
+  addMmksiSpec: (productId: nat, specKey: text, specValue: text,
+   displayOrder: nat) -> (MmksiSpec);
+  addMmksiVariant: (productId: nat, name: text, isPremium: bool, thumbnailId:
+   opt text, price: nat, displayOrder: nat) -> (MmksiVariant);
+  addMmksiVariantColor: (variantId: nat, colorName: text, price: nat,
+   swatchImageId: opt text, carImageId: opt text) -> (MmksiVariantColor);
+  addPromo: (title: text, slug: text, bannerId: opt text, description: 
+   text, startDate: int, endDate: int, isActive: bool, displayOrder: 
+   nat) -> (Promo);
+  addSpecCell: (rowId: text, columnId: text, value: text, colspan: nat) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecCell;
+    });
+  addSpecColumn: (headerId: text, name: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecColumn;
+    });
+  addSpecRow: (tabId: text, rowLabel: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecRow;
+    });
+  addSpecTab: (headerId: text, name: text, isDefaultOpen: bool) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecTab;
+    });
+  addTestimonial: (name: text, city: text, vehicle: text, purchaseDate: 
+   text, rating: nat, content: text, photoId: opt text, isActive: bool,
+   displayOrder: nat) -> (Testimonial);
+  addUser: (principalId: text, role: UserRole) -> (User);
+  approveComment: (id: nat) -> (bool);
+  assignCallerUserRole: (user: principal, role: UserRole__1) -> ();
+  createFusoSpecGroup: (tabId: nat, groupLabel: text, groupIcon: text,
+   isDefaultOpen: bool, sortOrder: nat) -> (FusoSpecGroup);
+  createFusoSpecTab: (vehicleId: nat, tabLabel: text, tabIcon: text,
+   sortOrder: nat) -> (FusoSpecTab);
+  createSpecHeader: (vehicleId: text, title: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecHeader;
+    });
+  deleteBlogCategory: (id: nat) -> (bool);
+  deleteBlogPost: (id: nat) -> (bool);
+  deleteComment: (id: nat) -> (bool);
+  deleteCommentReport: (id: nat) -> (bool);
+  deleteCreditRequirement: (id: nat) -> (bool);
+  deleteFusoImage: (id: nat) -> (bool);
+  deleteFusoProduct: (id: nat) -> (bool);
+  deleteFusoSpec: (id: nat) -> (bool);
+  deleteFusoSpecCell: (cellId: nat) -> (bool);
+  deleteFusoSpecGroup: (groupId: nat) -> (bool);
+  deleteFusoSpecRow: (rowId: nat) -> (bool);
+  deleteFusoSpecTab: (tabId: nat) -> (bool);
+  deleteHomepageSlider: (id: nat) -> (bool);
+  deleteLead: (id: nat) -> (bool);
+  deleteMediaAsset: (id: nat) -> (bool);
+  deleteMmksiFeatureImage: (id: nat) -> (bool);
+  deleteMmksiFootnote: (id: nat) -> (bool);
+  deleteMmksiProduct: (id: nat) -> (bool);
+  deleteMmksiSpec: (id: nat) -> (bool);
+  deleteMmksiVariant: (id: nat) -> (bool);
+  deleteMmksiVariantColor: (id: nat) -> (bool);
+  deletePromo: (id: nat) -> (bool);
+  deleteSpecCell: (cellId: text) -> (variant {
+                                       err: text;
+                                       ok;
+                                     });
+  deleteSpecColumn: (columnId: text) -> (variant {
+                                           err: text;
+                                           ok;
+                                         });
+  deleteSpecHeader: (headerId: text) -> (variant {
+                                           err: text;
+                                           ok;
+                                         });
+  deleteSpecRow: (rowId: text) -> (variant {
+                                     err: text;
+                                     ok;
+                                   });
+  deleteSpecTab: (tabId: text) -> (variant {
+                                     err: text;
+                                     ok;
+                                   });
+  deleteTestimonial: (id: nat) -> (bool);
+  deleteUser: (id: nat) -> (bool);
+  duplicateSpecHeader: (headerId: text, newVehicleId: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecHeader;
+    });
+  duplicateSpecTab: (tabId: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecTab;
+    });
+  getBlogPost: (id: nat) -> (opt BlogPost) query;
+  getBlogPostBySlug: (slug: text) -> (opt BlogPost) query;
+  getCallerPrincipal: () -> (text) query;
+  getCallerUserRole: () -> (UserRole__1) query;
+  getCreditSettings: () -> (CreditSettings) query;
+  getFusoProduct: (id: nat) -> (opt FusoProduct) query;
+  getFusoProductBySlug: (slug: text) -> (opt FusoProduct) query;
+  getFusoSpecs: (vehicleId: nat) -> (FusoSpecData) query;
+  getHeroSettings: () -> (HeroSettings) query;
+  getLead: (id: nat) -> (opt Lead) query;
+  getLogo: (logoType: LogoType) -> (opt SiteLogo) query;
+  getMediaAsset: (id: nat) -> (opt MediaAsset) query;
+  getMmksiProduct: (id: nat) -> (opt MmksiProduct) query;
+  getMmksiProductBySlug: (slug: text) -> (opt MmksiProduct) query;
+  getMmksiVariant: (id: nat) -> (opt MmksiVariant) query;
+  getPromo: (id: nat) -> (opt Promo) query;
+  getPromoBySlug: (slug: text) -> (opt Promo) query;
+  getSalesProfile: () -> (SalesProfile) query;
+  getSeoMeta: (entityType: text, entityId: nat) -> (opt SeoMeta) query;
+  getSiteSettings: () -> (SiteSettings) query;
+  getTestimonial: (id: nat) -> (opt Testimonial) query;
+  getTopPages: (limit: nat) -> (vec PageViewEntry) query;
+  getTrendData: (days: nat) -> (vec TrendEntry) query;
+  getUser: (id: nat) -> (opt User) query;
+  getVehicleSpecs: (vehicleId: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecData;
+    }) query;
+  getVisitorStats: () -> (VisitorStats) query;
+  isCallerAdmin: () -> (bool) query;
+  likeComment: (commentId: nat, userIdentifier: text) -> (bool);
+  listAllComments: () -> (vec BlogComment) query;
+  listBlogCategories: () -> (vec BlogCategory) query;
+  listBlogPosts: () -> (vec BlogPost) query;
+  listBlogPostsByCategory: (categoryId: nat) -> (vec BlogPost) query;
+  listCommentReports: () -> (vec CommentReport) query;
+  listCommentsByPost: (postId: nat) -> (vec BlogComment) query;
+  listCreditRequirements: () -> (vec CreditRequirement) query;
+  listFusoImagesByProduct: (productId: nat) -> (vec FusoImage) query;
+  listFusoProducts: () -> (vec FusoProduct) query;
+  listFusoProductsByCategory: (category: FusoCategory) ->
+   (vec FusoProduct) query;
+  listFusoSpecsByProduct: (productId: nat) -> (vec FusoSpec) query;
+  listHomepageSliders: () -> (vec HomepageSlider) query;
+  listLeads: () -> (vec Lead) query;
+  listLogos: () -> (vec SiteLogo) query;
+  listMediaAssets: () -> (vec MediaAsset) query;
+  listMmksiAfterSaleImagesByProduct: (productId: nat) ->
+   (vec MmksiAfterSaleImage) query;
+  listMmksiColorsByVariant: (variantId: nat) -> (vec MmksiVariantColor) query;
+  listMmksiFeatureImagesByProduct: (productId: nat) ->
+   (vec MmksiFeatureImage) query;
+  listMmksiFootnotesByProduct: (productId: nat) -> (vec MmksiFootnote) query;
+  listMmksiProducts: () -> (vec MmksiProduct) query;
+  listMmksiSpecsByProduct: (productId: nat) -> (vec MmksiSpec) query;
+  listMmksiVariantsByProduct: (productId: nat) -> (vec MmksiVariant) query;
+  listPromos: () -> (vec Promo) query;
+  listRepliesByComment: (commentId: nat) -> (vec BlogComment) query;
+  listSocialLinks: () -> (vec SocialLink) query;
+  listTestimonials: () -> (vec Testimonial) query;
+  listUsers: () -> (vec User) query;
+  reorderFusoProducts: (orderedIds: vec nat) -> (bool);
+  reorderFusoSpecGroups: (tabId: nat, groupIds: vec nat) -> (bool);
+  reorderFusoSpecRows: (groupId: nat, rowIds: vec nat) -> (bool);
+  reorderFusoSpecTabs: (vehicleId: nat, tabIds: vec nat) -> (bool);
+  reorderMmksiProducts: (orderedIds: vec nat) -> (bool);
+  reorderPromos: (orderedIds: vec nat) -> (bool);
+  reorderSpecColumns: (headerId: text, columnIds: vec text) ->
+   (variant {
+      err: text;
+      ok;
+    });
+  reorderSpecRows: (tabId: text, rowIds: vec text) ->
+   (variant {
+      err: text;
+      ok;
+    });
+  reorderSpecTabs: (headerId: text, tabIds: vec text) ->
+   (variant {
+      err: text;
+      ok;
+    });
+  reorderTestimonials: (orderedIds: vec nat) -> (bool);
+  reportComment: (commentId: nat, reason: text) -> (CommentReport);
+  resetVisitorStats: () -> ();
+  setLogo: (logoType: LogoType, mediaId: opt text) -> (SiteLogo);
+  setMmksiAfterSaleImage: (productId: nat, imageId: opt text, slot: nat) ->
+   (MmksiAfterSaleImage);
+  setSeoMeta: (entityType: text, entityId: nat, metaTitle: text,
+   metaDescription: text, metaKeywords: text, ogImageId: opt text,
+   canonicalUrl: text) -> (SeoMeta);
+  setSocialLink: (platform: SocialPlatform, url: text) -> (SocialLink);
+  trackEvent: (eventType: AnalyticsEventType, value: text) -> ();
+  trackVisitor: (page: text) -> ();
+  unlikeComment: (commentId: nat, userIdentifier: text) -> (bool);
+  updateBlogPost: (id: nat, title: text, slug: text, categoryId: nat, author:
+   text, summary: text, content: text, coverId: opt text, isActive: bool,
+   displayOrder: nat) -> (opt BlogPost);
+  updateCreditRequirement: (id: nat, title: text, items: vec text) ->
+   (opt CreditRequirement);
+  updateCreditSettings: (adminFee: nat, interestRate: float64, insuranceRate:
+   float64, provisionRate: float64, footnotes: vec text) -> (CreditSettings);
+  updateFusoImage: (id: nat, imageType: FusoImageType, title: text,
+   description: text, mediaId: opt text, displayOrder: nat) ->
+   (opt FusoImage);
+  updateFusoProduct: (id: nat, name: text, slug: text, category:
+   FusoCategory, subcategory: text, priceChassisMin: opt nat, description:
+   text, heroImageId: opt text, mainImageId: opt text, brochureId: opt text,
+   isActive: bool, displayOrder: nat) -> (opt FusoProduct);
+  updateFusoSpecCell: (cellId: nat, cellContent: text, isPrice: bool,
+   priceNote: text) -> (FusoSpecCell);
+  updateFusoSpecGroup: (groupId: nat, groupLabel: text, groupIcon: text,
+   isDefaultOpen: bool, sortOrder: nat) -> (FusoSpecGroup);
+  updateFusoSpecRow: (rowId: nat, sortOrder: nat) -> (FusoSpecRow);
+  updateFusoSpecTab: (tabId: nat, tabLabel: text, tabIcon: text, sortOrder:
+   nat) -> (FusoSpecTab);
+  updateHeroSettings: (updated: HeroSettings) -> (HeroSettings);
+  updateHomepageSlider: (id: nat, title: text, subtitle: text, mediaId:
+   opt text, displayOrder: nat) -> (opt HomepageSlider);
+  updateMmksiProduct: (id: nat, name: text, slug: text, category:
+   MmksiCategory, description: text, heroType: HeroType, heroMediaId:
+   opt text, titleImageId: opt text, brochureId: opt text, isActive: 
+   bool, displayOrder: nat) -> (opt MmksiProduct);
+  updateMmksiVariant: (id: nat, name: text, isPremium: bool, thumbnailId:
+   opt text, price: nat, displayOrder: nat) -> (opt MmksiVariant);
+  updateMmksiVariantColor: (id: nat, colorName: text, price: nat,
+   swatchImageId: opt text, carImageId: opt text) -> (opt MmksiVariantColor);
+  updatePromo: (id: nat, title: text, slug: text, bannerId: opt text,
+   description: text, startDate: int, endDate: int, isActive: bool,
+   displayOrder: nat) -> (opt Promo);
+  updateSalesProfile: (name: text, photoId: opt text) -> (SalesProfile);
+  updateSiteSettings: (updated: SiteSettings) -> (SiteSettings);
+  updateSpecCell: (cellId: text, value: text, colspan: nat) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecCell;
+    });
+  updateSpecColumn: (columnId: text, name: text, sortOrder: nat) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecColumn;
+    });
+  updateSpecHeader: (headerId: text, title: text) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecHeader;
+    });
+  updateSpecRow: (rowId: text, rowLabel: text, sortOrder: nat) ->
+   (variant {
+      err: text;
+      ok: VehicleSpecRow;
+    });
+  updateSpecTab: (tabId: text, name: text, sortOrder: nat, isDefaultOpen:
+   bool) -> (variant {
+               err: text;
+               ok: VehicleSpecTab;
+             });
+  updateTestimonial: (id: nat, name: text, city: text, vehicle: text,
+   purchaseDate: text, rating: nat, content: text, photoId: opt text,
+   isActive: bool, displayOrder: nat) -> (opt Testimonial);
+  updateUser: (id: nat, role: UserRole) -> (opt User);
+}

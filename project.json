@@ -1,0 +1,27 @@
+{
+  "overview": "Website enterprise dealer Mitsubishi Srikandi Subang dengan CMS dinamis penuh untuk menampilkan produk MMKSI dan Fuso, promo, blog, testimoni, dan fitur lead generation WhatsApp. Dikelola melalui admin panel lengkap dengan 11 seksi.",
+  "features": [
+    "Admin panel 11 seksi (Dashboard, MMKSI, Fuso, Promo, Testimoni, Blog, Media Manager, Leads, Simulasi, Statistik, Pengaturan)",
+    "Katalog produk MMKSI interaktif dengan pemilihan varian dan warna dinamis",
+    "Katalog produk Fuso dengan 3 kategori (Light Duty, Medium Duty, Tractor Head)",
+    "Sistem blog dengan komentar bersarang, likes, laporan, dan moderasi",
+    "Form simulasi kredit dan kontak dengan penyimpanan leads otomatis",
+    "Halaman pencarian global untuk semua konten",
+    "SEO lengkap dengan structured data JSON-LD",
+    "Mobile-first responsive dengan bottom bar auto-hide",
+    "Integrasi WhatsApp untuk lead generation",
+    "Internet Identity authentication untuk admin"
+  ],
+  "category": "business",
+  "tags": [
+    "mitsubishi",
+    "dealer",
+    "automotive",
+    "cms",
+    "enterprise",
+    "indonesia",
+    "lead-generation",
+    "catalog"
+  ],
+  "last_updated": "2026-05-20T04:37:45.215Z"
+}

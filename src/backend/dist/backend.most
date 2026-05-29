@@ -1,0 +1,2027 @@
+// Version: 4.0.0
+type AccessControlState__224414087 = AccessControlState__45017055;
+type AccessControlState__45017055 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__605269027<Principal, UserRole__1073662873>
+  };
+type AccessControlState__677131320 = AccessControlState__45017055;
+type AccessControlState__837670851 = AccessControlState__45017055;
+type AnalyticsEventType__154747042 = {#form_submit; #whatsapp_click};
+type AnalyticsEventType__405185202 = {#form_submit; #whatsapp_click};
+type AnalyticsEventType__556130878 = {#form_submit; #whatsapp_click};
+type AnalyticsEventType__783973041 = {#form_submit; #whatsapp_click};
+type AnalyticsEvent__228768049 =
+  {
+    createdAt : Int;
+    eventType : AnalyticsEventType__405185202;
+    id : Nat;
+    value : Text
+  };
+type AnalyticsEvent__38019333 =
+  {
+    createdAt : Int;
+    eventType : AnalyticsEventType__556130878;
+    id : Nat;
+    value : Text
+  };
+type AnalyticsEvent__598826665 =
+  {
+    createdAt : Int;
+    eventType : AnalyticsEventType__783973041;
+    id : Nat;
+    value : Text
+  };
+type AnalyticsEvent__83138002 =
+  {
+    createdAt : Int;
+    eventType : AnalyticsEventType__154747042;
+    id : Nat;
+    value : Text
+  };
+type BlogCategory__198952466 = {id : Nat; name : Text; slug : Text};
+type BlogCategory__432997258 = {id : Nat; name : Text; slug : Text};
+type BlogCategory__541533666 = {id : Nat; name : Text; slug : Text};
+type BlogCategory__907205339 = {id : Nat; name : Text; slug : Text};
+type BlogComment__1023053655 =
+  {
+    content : Text;
+    createdAt : Int;
+    email : Text;
+    id : Nat;
+    isApproved : Bool;
+    isDeleted : Bool;
+    level : Nat;
+    likeCount : Nat;
+    name : Text;
+    parentId : ?Nat;
+    postId : Nat
+  };
+type BlogComment__436101132 =
+  {
+    content : Text;
+    createdAt : Int;
+    email : Text;
+    id : Nat;
+    isApproved : Bool;
+    isDeleted : Bool;
+    level : Nat;
+    likeCount : Nat;
+    name : Text;
+    parentId : ?Nat;
+    postId : Nat
+  };
+type BlogComment__899827503 =
+  {
+    content : Text;
+    createdAt : Int;
+    email : Text;
+    id : Nat;
+    isApproved : Bool;
+    isDeleted : Bool;
+    level : Nat;
+    likeCount : Nat;
+    name : Text;
+    parentId : ?Nat;
+    postId : Nat
+  };
+type BlogComment__902624013 =
+  {
+    content : Text;
+    createdAt : Int;
+    email : Text;
+    id : Nat;
+    isApproved : Bool;
+    isDeleted : Bool;
+    level : Nat;
+    likeCount : Nat;
+    name : Text;
+    parentId : ?Nat;
+    postId : Nat
+  };
+type BlogPost__72627970 =
+  {
+    author : Text;
+    categoryId : Nat;
+    content : Text;
+    coverId : ?Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    summary : Text;
+    title : Text;
+    updatedAt : Int
+  };
+type BlogPost__755726026 =
+  {
+    author : Text;
+    categoryId : Nat;
+    content : Text;
+    coverId : ?Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    summary : Text;
+    title : Text;
+    updatedAt : Int
+  };
+type BlogPost__850525728 =
+  {
+    author : Text;
+    categoryId : Nat;
+    content : Text;
+    coverId : ?Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    summary : Text;
+    title : Text;
+    updatedAt : Int
+  };
+type BlogPost__856992127 =
+  {
+    author : Text;
+    categoryId : Nat;
+    content : Text;
+    coverId : ?Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    summary : Text;
+    title : Text;
+    updatedAt : Int
+  };
+type CommentLike__1024178121 =
+  {commentId : Nat; createdAt : Int; id : Nat; userIdentifier : Text};
+type CommentLike__197646214 =
+  {commentId : Nat; createdAt : Int; id : Nat; userIdentifier : Text};
+type CommentLike__890486119 =
+  {commentId : Nat; createdAt : Int; id : Nat; userIdentifier : Text};
+type CommentLike__895822804 =
+  {commentId : Nat; createdAt : Int; id : Nat; userIdentifier : Text};
+type CommentReport__157762169 =
+  {commentId : Nat; createdAt : Int; id : Nat; reason : Text};
+type CommentReport__745948056 =
+  {commentId : Nat; createdAt : Int; id : Nat; reason : Text};
+type CommentReport__828991355 =
+  {commentId : Nat; createdAt : Int; id : Nat; reason : Text};
+type CommentReport__954701335 =
+  {commentId : Nat; createdAt : Int; id : Nat; reason : Text};
+type CreditRequirement__171467519 = {id : Nat; items : [Text]; title : Text};
+type CreditRequirement__929748987 = {id : Nat; items : [Text]; title : Text};
+type CreditRequirement__986918079 = {id : Nat; items : [Text]; title : Text};
+type CreditRequirement__9953404 = {id : Nat; items : [Text]; title : Text};
+type CreditSettings__828861786 =
+  {
+    adminFee : Nat;
+    footnotes : [Text];
+    insuranceRate : Float;
+    interestRate : Float;
+    provisionRate : Float
+  };
+type CreditSettings__854610232 =
+  {
+    adminFee : Nat;
+    footnotes : [Text];
+    insuranceRate : Float;
+    interestRate : Float;
+    provisionRate : Float
+  };
+type CreditSettings__874488090 =
+  {
+    adminFee : Nat;
+    footnotes : [Text];
+    insuranceRate : Float;
+    interestRate : Float;
+    provisionRate : Float
+  };
+type Data__791452850<K, V> =
+  {var count : Nat__490723111; kvs : [var ?(K, V)]};
+type FileType__383461213 = {#image; #pdf; #video};
+type FileType__72870314 = {#image; #pdf; #video};
+type FileType__920275372 = {#image; #pdf; #video};
+type FileType__953138436 = {#image; #pdf; #video};
+type FusoCategory__337553838 = {#light_duty; #medium_duty; #tractor_head};
+type FusoCategory__491826889 = {#light_duty; #medium_duty; #tractor_head};
+type FusoCategory__940433924 = {#light_duty; #medium_duty; #tractor_head};
+type FusoCategory__992700166 = {#light_duty; #medium_duty; #tractor_head};
+type FusoImageType__152208615 = {#cabin; #chassis; #karoseri};
+type FusoImageType__157371595 = {#cabin; #chassis; #karoseri};
+type FusoImageType__41193975 = {#cabin; #chassis; #karoseri};
+type FusoImageType__513115885 = {#cabin; #chassis; #karoseri};
+type FusoImage__199336069 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageType : FusoImageType__152208615;
+    mediaId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type FusoImage__858772946 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageType : FusoImageType__41193975;
+    mediaId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type FusoImage__949514528 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageType : FusoImageType__157371595;
+    mediaId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type FusoImage__97169545 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageType : FusoImageType__513115885;
+    mediaId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type FusoProduct__142285532 =
+  {
+    brochureId : ?Text;
+    category : FusoCategory__940433924;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroImageId : ?Text;
+    id : Nat;
+    isActive : Bool;
+    mainImageId : ?Text;
+    name : Text;
+    priceChassisMin : ?Nat;
+    slug : Text;
+    subcategory : Text;
+    updatedAt : Int
+  };
+type FusoProduct__235716932 =
+  {
+    brochureId : ?Text;
+    category : FusoCategory__992700166;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroImageId : ?Text;
+    id : Nat;
+    isActive : Bool;
+    mainImageId : ?Text;
+    name : Text;
+    priceChassisMin : ?Nat;
+    slug : Text;
+    subcategory : Text;
+    updatedAt : Int
+  };
+type FusoProduct__558425992 =
+  {
+    brochureId : ?Text;
+    category : FusoCategory__337553838;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroImageId : ?Text;
+    id : Nat;
+    isActive : Bool;
+    mainImageId : ?Text;
+    name : Text;
+    priceChassisMin : ?Nat;
+    slug : Text;
+    subcategory : Text;
+    updatedAt : Int
+  };
+type FusoProduct__792223079 =
+  {
+    brochureId : ?Text;
+    category : FusoCategory__491826889;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroImageId : ?Text;
+    id : Nat;
+    isActive : Bool;
+    mainImageId : ?Text;
+    name : Text;
+    priceChassisMin : ?Nat;
+    slug : Text;
+    subcategory : Text;
+    updatedAt : Int
+  };
+type FusoSpecCell__281299794 =
+  {
+    cellContent : Text;
+    cellType : Text;
+    id : Nat;
+    isPrice : Bool;
+    priceNote : Text;
+    rowId : Nat;
+    sortOrder : Nat
+  };
+type FusoSpecCell__479994265 =
+  {
+    cellContent : Text;
+    cellType : Text;
+    id : Nat;
+    isPrice : Bool;
+    priceNote : Text;
+    rowId : Nat;
+    sortOrder : Nat
+  };
+type FusoSpecCell__907392255 =
+  {
+    cellContent : Text;
+    cellType : Text;
+    id : Nat;
+    isPrice : Bool;
+    priceNote : Text;
+    rowId : Nat;
+    sortOrder : Nat
+  };
+type FusoSpecGroup__1054657762 =
+  {
+    createdAt : Int;
+    groupIcon : Text;
+    groupLabel : Text;
+    id : Nat;
+    isDefaultOpen : Bool;
+    sortOrder : Nat;
+    tabId : Nat;
+    updatedAt : Int
+  };
+type FusoSpecGroup__1069029324 =
+  {
+    createdAt : Int;
+    groupIcon : Text;
+    groupLabel : Text;
+    id : Nat;
+    isDefaultOpen : Bool;
+    sortOrder : Nat;
+    tabId : Nat;
+    updatedAt : Int
+  };
+type FusoSpecGroup__991403955 =
+  {
+    createdAt : Int;
+    groupIcon : Text;
+    groupLabel : Text;
+    id : Nat;
+    isDefaultOpen : Bool;
+    sortOrder : Nat;
+    tabId : Nat;
+    updatedAt : Int
+  };
+type FusoSpecRow__242178323 =
+  {groupId : Nat; id : Nat; rowType : Text; sortOrder : Nat};
+type FusoSpecRow__482451507 =
+  {groupId : Nat; id : Nat; rowType : Text; sortOrder : Nat};
+type FusoSpecRow__497028562 =
+  {groupId : Nat; id : Nat; rowType : Text; sortOrder : Nat};
+type FusoSpecTab__167760692 =
+  {
+    createdAt : Int;
+    id : Nat;
+    sortOrder : Nat;
+    tabIcon : Text;
+    tabLabel : Text;
+    updatedAt : Int;
+    vehicleId : Nat
+  };
+type FusoSpecTab__418680051 =
+  {
+    createdAt : Int;
+    id : Nat;
+    sortOrder : Nat;
+    tabIcon : Text;
+    tabLabel : Text;
+    updatedAt : Int;
+    vehicleId : Nat
+  };
+type FusoSpecTab__650066542 =
+  {
+    createdAt : Int;
+    id : Nat;
+    sortOrder : Nat;
+    tabIcon : Text;
+    tabLabel : Text;
+    updatedAt : Int;
+    vehicleId : Nat
+  };
+type FusoSpec__444570479 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type FusoSpec__449824219 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type FusoSpec__805204003 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type FusoSpec__972050316 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type HeroSettings__256250361 =
+  {
+    fusoHeroId : ?Text;
+    fusoLightDutyHeroId : ?Text;
+    fusoMediumDutyHeroId : ?Text;
+    fusoTractorHeadHeroId : ?Text;
+    heroVideoId : ?Text;
+    mmksiCatalogHeroId : ?Text
+  };
+type HeroSettings__456331049 =
+  {
+    fusoHeroId : ?Text;
+    fusoLightDutyHeroId : ?Text;
+    fusoMediumDutyHeroId : ?Text;
+    fusoTractorHeadHeroId : ?Text;
+    heroVideoId : ?Text;
+    mmksiCatalogHeroId : ?Text;
+    promoHeroImageUrl : ?Text
+  };
+type HeroSettings__707299576 =
+  {
+    fusoHeroId : ?Text;
+    fusoLightDutyHeroId : ?Text;
+    fusoMediumDutyHeroId : ?Text;
+    fusoTractorHeadHeroId : ?Text;
+    heroVideoId : ?Text;
+    mmksiCatalogHeroId : ?Text
+  };
+type HeroType__1015655247 = {#image; #video};
+type HeroType__284718334 = {#image; #video};
+type HeroType__75102868 = {#image; #video};
+type HeroType__819852344 = {#image; #video};
+type HomepageSlider__1036265297 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    mediaId : ?Text;
+    subtitle : Text;
+    title : Text
+  };
+type HomepageSlider__1072496825 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    mediaId : ?Text;
+    subtitle : Text;
+    title : Text
+  };
+type HomepageSlider__625505921 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    mediaId : ?Text;
+    subtitle : Text;
+    title : Text
+  };
+type HomepageSlider__819710609 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    mediaId : ?Text;
+    subtitle : Text;
+    title : Text
+  };
+type Internal__8484328<K, V> =
+  {children : [var ?Node__46230540<K, V>]; data : Data__791452850<K, V>};
+type LeadSource__274178331 = {#cta; #kontak; #simulasi};
+type LeadSource__474453672 = {#cta; #kontak; #simulasi};
+type LeadSource__5822740 = {#cta; #kontak; #simulasi};
+type LeadSource__829062046 = {#cta; #kontak; #simulasi};
+type Lead__378037933 =
+  {
+    address : Text;
+    createdAt : Int;
+    dp : ?Nat;
+    email : Text;
+    id : Nat;
+    message : ?Text;
+    name : Text;
+    otr : ?Nat;
+    phone : Text;
+    source : LeadSource__474453672;
+    tenor : ?Nat;
+    vehicle : Text;
+    vehicleContext : ?Text
+  };
+type Lead__531162083 =
+  {
+    address : Text;
+    createdAt : Int;
+    dp : ?Nat;
+    email : Text;
+    id : Nat;
+    message : ?Text;
+    name : Text;
+    otr : ?Nat;
+    phone : Text;
+    source : LeadSource__829062046;
+    tenor : ?Nat;
+    vehicle : Text;
+    vehicleContext : ?Text
+  };
+type Lead__595629130 =
+  {
+    address : Text;
+    createdAt : Int;
+    dp : ?Nat;
+    email : Text;
+    id : Nat;
+    message : ?Text;
+    name : Text;
+    otr : ?Nat;
+    phone : Text;
+    source : LeadSource__5822740;
+    tenor : ?Nat;
+    vehicle : Text
+  };
+type Lead__799066917 =
+  {
+    address : Text;
+    createdAt : Int;
+    dp : ?Nat;
+    email : Text;
+    id : Nat;
+    message : ?Text;
+    name : Text;
+    otr : ?Nat;
+    phone : Text;
+    source : LeadSource__274178331;
+    tenor : ?Nat;
+    vehicle : Text
+  };
+type Leaf__809889148<K, V> = {data : Data__791452850<K, V>};
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type LogoType__110119388 =
+  {#adminLogin; #favicon; #footer; #main; #navbarFuso; #navbarMmksi};
+type LogoType__385310448 =
+  {#adminLogin; #favicon; #footer; #main; #navbarFuso; #navbarMmksi};
+type LogoType__652855320 =
+  {#adminLogin; #favicon; #footer; #main; #navbarFuso; #navbarMmksi};
+type LogoType__754022798 =
+  {#adminLogin; #favicon; #footer; #main; #navbarFuso; #navbarMmksi};
+type Map__158565046<K, V> = Map__297112838<K, V>;
+type Map__297112838<K, V> =
+  {var root : Node__46230540<K, V>; var size : Nat__490723111};
+type Map__605269027<K, V> = Map__158565046<K, V>;
+type MediaAsset__154646195 =
+  {
+    createdAt : Int;
+    fileName : Text;
+    fileSize : Nat;
+    fileType : FileType__953138436;
+    fileUrl : Text;
+    id : Nat
+  };
+type MediaAsset__587285550 =
+  {
+    createdAt : Int;
+    fileName : Text;
+    fileSize : Nat;
+    fileType : FileType__72870314;
+    fileUrl : Text;
+    id : Nat
+  };
+type MediaAsset__691867815 =
+  {
+    createdAt : Int;
+    fileName : Text;
+    fileSize : Nat;
+    fileType : FileType__920275372;
+    fileUrl : Text;
+    id : Nat
+  };
+type MediaAsset__766868049 =
+  {
+    createdAt : Int;
+    fileName : Text;
+    fileSize : Nat;
+    fileType : FileType__383461213;
+    fileUrl : Text;
+    id : Nat
+  };
+type MmksiAfterSaleImage__1057777355 =
+  {id : Nat; imageId : ?Text; productId : Nat; slot : Nat};
+type MmksiAfterSaleImage__168293392 =
+  {id : Nat; imageId : ?Text; productId : Nat; slot : Nat};
+type MmksiAfterSaleImage__577507283 =
+  {id : Nat; imageId : ?Text; productId : Nat; slot : Nat};
+type MmksiAfterSaleImage__836391278 =
+  {id : Nat; imageId : ?Text; productId : Nat; slot : Nat};
+type MmksiCategory__35447062 = {#commercial; #passenger};
+type MmksiCategory__471216853 = {#commercial; #passenger};
+type MmksiCategory__662441100 = {#commercial; #passenger};
+type MmksiCategory__756244650 = {#commercial; #passenger};
+type MmksiFeatureImage__166521181 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type MmksiFeatureImage__200635573 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type MmksiFeatureImage__380850800 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type MmksiFeatureImage__729609909 =
+  {
+    description : Text;
+    displayOrder : Nat;
+    id : Nat;
+    imageId : ?Text;
+    productId : Nat;
+    title : Text
+  };
+type MmksiFootnote__101750181 =
+  {displayOrder : Nat; id : Nat; note : Text; productId : Nat};
+type MmksiFootnote__667050395 =
+  {displayOrder : Nat; id : Nat; note : Text; productId : Nat};
+type MmksiFootnote__813210536 =
+  {displayOrder : Nat; id : Nat; note : Text; productId : Nat};
+type MmksiFootnote__923839751 =
+  {displayOrder : Nat; id : Nat; note : Text; productId : Nat};
+type MmksiProduct__102002508 =
+  {
+    brochureId : ?Text;
+    category : MmksiCategory__35447062;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroMediaId : ?Text;
+    heroType : HeroType__284718334;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    slug : Text;
+    titleImageId : ?Text;
+    updatedAt : Int
+  };
+type MmksiProduct__1045237915 =
+  {
+    brochureId : ?Text;
+    category : MmksiCategory__756244650;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroMediaId : ?Text;
+    heroType : HeroType__819852344;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    slug : Text;
+    titleImageId : ?Text;
+    updatedAt : Int
+  };
+type MmksiProduct__183935742 =
+  {
+    brochureId : ?Text;
+    category : MmksiCategory__662441100;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroMediaId : ?Text;
+    heroType : HeroType__75102868;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    slug : Text;
+    titleImageId : ?Text;
+    updatedAt : Int
+  };
+type MmksiProduct__952769358 =
+  {
+    brochureId : ?Text;
+    category : MmksiCategory__471216853;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    heroMediaId : ?Text;
+    heroType : HeroType__1015655247;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    slug : Text;
+    titleImageId : ?Text;
+    updatedAt : Int
+  };
+type MmksiSpec__1055753918 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type MmksiSpec__265358181 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type MmksiSpec__332613696 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type MmksiSpec__591072769 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    productId : Nat;
+    specKey : Text;
+    specValue : Text
+  };
+type MmksiVariantColor__261919480 =
+  {
+    carImageId : ?Text;
+    colorName : Text;
+    id : Nat;
+    price : Nat;
+    swatchImageId : ?Text;
+    variantId : Nat
+  };
+type MmksiVariantColor__50460941 =
+  {
+    carImageId : ?Text;
+    colorName : Text;
+    id : Nat;
+    price : Nat;
+    swatchImageId : ?Text;
+    variantId : Nat
+  };
+type MmksiVariantColor__608894557 =
+  {
+    carImageId : ?Text;
+    colorName : Text;
+    id : Nat;
+    price : Nat;
+    swatchImageId : ?Text;
+    variantId : Nat
+  };
+type MmksiVariantColor__780607488 =
+  {
+    carImageId : ?Text;
+    colorName : Text;
+    id : Nat;
+    price : Nat;
+    swatchImageId : ?Text;
+    variantId : Nat
+  };
+type MmksiVariant__1004682915 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    isPremium : Bool;
+    name : Text;
+    price : Nat;
+    productId : Nat;
+    thumbnailId : ?Text
+  };
+type MmksiVariant__329951996 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    isPremium : Bool;
+    name : Text;
+    price : Nat;
+    productId : Nat;
+    thumbnailId : ?Text
+  };
+type MmksiVariant__678764737 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    isPremium : Bool;
+    name : Text;
+    price : Nat;
+    productId : Nat;
+    thumbnailId : ?Text
+  };
+type MmksiVariant__787671643 =
+  {
+    displayOrder : Nat;
+    id : Nat;
+    isPremium : Bool;
+    name : Text;
+    price : Nat;
+    productId : Nat;
+    thumbnailId : ?Text
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__16827284 =
+  {
+    accessControlState : AccessControlState__677131320;
+    analyticsEvents : Map__605269027<Nat, AnalyticsEvent__83138002>;
+    blogByCategory : Map__605269027<Nat, List__415060402<Nat>>;
+    blogCategories : Map__605269027<Nat, BlogCategory__432997258>;
+    blogComments : Map__605269027<Nat, BlogComment__436101132>;
+    blogPosts : Map__605269027<Nat, BlogPost__850525728>;
+    commentLikes : Map__605269027<Nat, CommentLike__197646214>;
+    commentReports : Map__605269027<Nat, CommentReport__157762169>;
+    commentsByPost : Map__605269027<Nat, List__415060402<Nat>>;
+    creditRequirements : Map__605269027<Nat, CreditRequirement__9953404>;
+    var creditSettings : CreditSettings__874488090;
+    fusoByCategory : Map__605269027<Text, List__415060402<Nat>>;
+    fusoImages : Map__605269027<Nat, FusoImage__199336069>;
+    fusoImagesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoProducts : Map__605269027<Nat, FusoProduct__792223079>;
+    fusoSpecCells : Map__605269027<Nat, FusoSpecCell__907392255>;
+    fusoSpecCellsByRow : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecGroups : Map__605269027<Nat, FusoSpecGroup__1054657762>;
+    fusoSpecGroupsByTab : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecRows : Map__605269027<Nat, FusoSpecRow__242178323>;
+    fusoSpecRowsByGroup : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecTabs : Map__605269027<Nat, FusoSpecTab__650066542>;
+    fusoSpecTabsByVehicle : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecs : Map__605269027<Nat, FusoSpec__444570479>;
+    var heroSettings : HeroSettings__456331049;
+    homepageSliders : Map__605269027<Nat, HomepageSlider__1072496825>;
+    leads : Map__605269027<Nat, Lead__378037933>;
+    mediaAssets : Map__605269027<Nat, MediaAsset__154646195>;
+    mmksiAfterSaleImages :
+      Map__605269027<Nat, MmksiAfterSaleImage__1057777355>;
+    mmksiColors : Map__605269027<Nat, MmksiVariantColor__780607488>;
+    mmksiColorsByVariant : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiFeatureImages : Map__605269027<Nat, MmksiFeatureImage__200635573>;
+    mmksiFootnotes : Map__605269027<Nat, MmksiFootnote__923839751>;
+    mmksiFootnotesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiProducts : Map__605269027<Nat, MmksiProduct__183935742>;
+    mmksiSpecs : Map__605269027<Nat, MmksiSpec__265358181>;
+    mmksiSpecsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiVariants : Map__605269027<Nat, MmksiVariant__787671643>;
+    mmksiVariantsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    var nextBlogCategoryId : Nat;
+    var nextBlogCommentId : Nat;
+    var nextBlogPostId : Nat;
+    var nextCommentLikeId : Nat;
+    var nextCommentReportId : Nat;
+    var nextCreditReqId : Nat;
+    var nextEventId : Nat;
+    var nextFusoImageId : Nat;
+    var nextFusoProductId : Nat;
+    var nextFusoSpecCellId : Nat;
+    var nextFusoSpecGroupId : Nat;
+    var nextFusoSpecId : Nat;
+    var nextFusoSpecRowId : Nat;
+    var nextFusoSpecTabId : Nat;
+    var nextLeadId : Nat;
+    var nextLogoId : Nat;
+    var nextMediaId : Nat;
+    var nextMmksiAfterSaleImageId : Nat;
+    var nextMmksiColorId : Nat;
+    var nextMmksiFeatureImageId : Nat;
+    var nextMmksiFootnoteId : Nat;
+    var nextMmksiProductId : Nat;
+    var nextMmksiSpecId : Nat;
+    var nextMmksiVariantId : Nat;
+    var nextPromoId : Nat;
+    var nextSeoId : Nat;
+    var nextSliderId : Nat;
+    var nextSocialLinkId : Nat;
+    var nextTestimonialId : Nat;
+    var nextUserId : Nat;
+    var nextVisitorId : Nat;
+    promos : Map__605269027<Nat, Promo__701836721>;
+    repliesByComment : Map__605269027<Nat, List__415060402<Nat>>;
+    var salesProfile : SalesProfile__657984569;
+    seoMetas : Map__605269027<Text, SeoMeta__183652027>;
+    siteLogos : Map__605269027<Nat, SiteLogo__344711032>;
+    var siteSettings : SiteSettings__632854098;
+    socialLinks : Map__605269027<Nat, SocialLink__927200951>;
+    testimonials : Map__605269027<Nat, Testimonial__752863560>;
+    users : Map__605269027<Nat, User__556763779>;
+    vehicleSpecCells : Map__605269027<Text, VehicleSpecCell__1056036400>;
+    vehicleSpecCellsByRow : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecColumns : Map__605269027<Text, VehicleSpecColumn__297018892>;
+    vehicleSpecColumnsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecCounter : {var val : Nat};
+    vehicleSpecHeaders : Map__605269027<Text, VehicleSpecHeader__256733842>;
+    vehicleSpecHeadersByVehicle : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecRows : Map__605269027<Text, VehicleSpecRow__877492843>;
+    vehicleSpecRowsByTab : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecTabs : Map__605269027<Text, VehicleSpecTab__504290214>;
+    vehicleSpecTabsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    visitors : Map__605269027<Nat, Visitor__205816904>
+  };
+type NewActor__480007266 =
+  {
+    accessControlState : AccessControlState__224414087;
+    analyticsEvents : Map__605269027<Nat, AnalyticsEvent__598826665>;
+    blogByCategory : Map__605269027<Nat, List__415060402<Nat>>;
+    blogCategories : Map__605269027<Nat, BlogCategory__907205339>;
+    blogComments : Map__605269027<Nat, BlogComment__902624013>;
+    blogPosts : Map__605269027<Nat, BlogPost__755726026>;
+    commentLikes : Map__605269027<Nat, CommentLike__890486119>;
+    commentReports : Map__605269027<Nat, CommentReport__828991355>;
+    commentsByPost : Map__605269027<Nat, List__415060402<Nat>>;
+    creditRequirements : Map__605269027<Nat, CreditRequirement__929748987>;
+    var creditSettings : CreditSettings__828861786;
+    fusoByCategory : Map__605269027<Text, List__415060402<Nat>>;
+    fusoImages : Map__605269027<Nat, FusoImage__858772946>;
+    fusoImagesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoProducts : Map__605269027<Nat, FusoProduct__558425992>;
+    fusoSpecCells : Map__605269027<Nat, FusoSpecCell__281299794>;
+    fusoSpecCellsByRow : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecGroups : Map__605269027<Nat, FusoSpecGroup__1069029324>;
+    fusoSpecGroupsByTab : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecRows : Map__605269027<Nat, FusoSpecRow__482451507>;
+    fusoSpecRowsByGroup : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecTabs : Map__605269027<Nat, FusoSpecTab__167760692>;
+    fusoSpecTabsByVehicle : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecs : Map__605269027<Nat, FusoSpec__449824219>;
+    var heroSettings : HeroSettings__256250361;
+    homepageSliders : Map__605269027<Nat, HomepageSlider__625505921>;
+    leads : Map__605269027<Nat, Lead__799066917>;
+    mediaAssets : Map__605269027<Nat, MediaAsset__691867815>;
+    mmksiAfterSaleImages :
+      Map__605269027<Nat, MmksiAfterSaleImage__577507283>;
+    mmksiColors : Map__605269027<Nat, MmksiVariantColor__50460941>;
+    mmksiColorsByVariant : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiFeatureImages : Map__605269027<Nat, MmksiFeatureImage__380850800>;
+    mmksiFootnotes : Map__605269027<Nat, MmksiFootnote__101750181>;
+    mmksiFootnotesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiProducts : Map__605269027<Nat, MmksiProduct__102002508>;
+    mmksiSpecs : Map__605269027<Nat, MmksiSpec__332613696>;
+    mmksiSpecsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiVariants : Map__605269027<Nat, MmksiVariant__678764737>;
+    mmksiVariantsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    var nextBlogCategoryId : Nat;
+    var nextBlogCommentId : Nat;
+    var nextBlogPostId : Nat;
+    var nextCommentLikeId : Nat;
+    var nextCommentReportId : Nat;
+    var nextCreditReqId : Nat;
+    var nextEventId : Nat;
+    var nextFusoImageId : Nat;
+    var nextFusoProductId : Nat;
+    var nextFusoSpecCellId : Nat;
+    var nextFusoSpecGroupId : Nat;
+    var nextFusoSpecId : Nat;
+    var nextFusoSpecRowId : Nat;
+    var nextFusoSpecTabId : Nat;
+    var nextLeadId : Nat;
+    var nextLogoId : Nat;
+    var nextMediaId : Nat;
+    var nextMmksiAfterSaleImageId : Nat;
+    var nextMmksiColorId : Nat;
+    var nextMmksiFeatureImageId : Nat;
+    var nextMmksiFootnoteId : Nat;
+    var nextMmksiProductId : Nat;
+    var nextMmksiSpecId : Nat;
+    var nextMmksiVariantId : Nat;
+    var nextPromoId : Nat;
+    var nextSeoId : Nat;
+    var nextSliderId : Nat;
+    var nextSocialLinkId : Nat;
+    var nextTestimonialId : Nat;
+    var nextUserId : Nat;
+    var nextVisitorId : Nat;
+    promos : Map__605269027<Nat, Promo__128207069>;
+    repliesByComment : Map__605269027<Nat, List__415060402<Nat>>;
+    var salesProfile : SalesProfile__607860204;
+    seoMetas : Map__605269027<Text, SeoMeta__869524366>;
+    siteLogos : Map__605269027<Nat, SiteLogo__501019895>;
+    var siteSettings : SiteSettings__293195074;
+    socialLinks : Map__605269027<Nat, SocialLink__1006893890>;
+    testimonials : Map__605269027<Nat, Testimonial__341693769>;
+    users : Map__605269027<Nat, User__1033771869>;
+    vehicleSpecCells : Map__605269027<Text, VehicleSpecCell__834617157>;
+    vehicleSpecCellsByRow : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecColumns : Map__605269027<Text, VehicleSpecColumn__748798381>;
+    vehicleSpecColumnsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecCounter : {var val : Nat};
+    vehicleSpecHeaders : Map__605269027<Text, VehicleSpecHeader__961112689>;
+    vehicleSpecHeadersByVehicle : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecRows : Map__605269027<Text, VehicleSpecRow__649151854>;
+    vehicleSpecRowsByTab : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecTabs : Map__605269027<Text, VehicleSpecTab__64723426>;
+    vehicleSpecTabsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    visitors : Map__605269027<Nat, Visitor__741728980>
+  };
+type NewActor__566393922 =
+  {
+    accessControlState : AccessControlState__837670851;
+    analyticsEvents : Map__605269027<Nat, AnalyticsEvent__228768049>;
+    blogByCategory : Map__605269027<Nat, List__415060402<Nat>>;
+    blogCategories : Map__605269027<Nat, BlogCategory__198952466>;
+    blogComments : Map__605269027<Nat, BlogComment__1023053655>;
+    blogPosts : Map__605269027<Nat, BlogPost__856992127>;
+    commentLikes : Map__605269027<Nat, CommentLike__895822804>;
+    commentReports : Map__605269027<Nat, CommentReport__954701335>;
+    commentsByPost : Map__605269027<Nat, List__415060402<Nat>>;
+    creditRequirements : Map__605269027<Nat, CreditRequirement__986918079>;
+    var creditSettings : CreditSettings__854610232;
+    fusoByCategory : Map__605269027<Text, List__415060402<Nat>>;
+    fusoImages : Map__605269027<Nat, FusoImage__949514528>;
+    fusoImagesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoProducts : Map__605269027<Nat, FusoProduct__142285532>;
+    fusoSpecs : Map__605269027<Nat, FusoSpec__972050316>;
+    var heroSettings : HeroSettings__707299576;
+    homepageSliders : Map__605269027<Nat, HomepageSlider__1036265297>;
+    leads : Map__605269027<Nat, Lead__595629130>;
+    mediaAssets : Map__605269027<Nat, MediaAsset__766868049>;
+    mmksiAfterSaleImages :
+      Map__605269027<Nat, MmksiAfterSaleImage__168293392>;
+    mmksiColors : Map__605269027<Nat, MmksiVariantColor__261919480>;
+    mmksiColorsByVariant : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiFeatureImages : Map__605269027<Nat, MmksiFeatureImage__166521181>;
+    mmksiFootnotes : Map__605269027<Nat, MmksiFootnote__813210536>;
+    mmksiFootnotesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiProducts : Map__605269027<Nat, MmksiProduct__952769358>;
+    mmksiSpecs : Map__605269027<Nat, MmksiSpec__591072769>;
+    mmksiSpecsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiVariants : Map__605269027<Nat, MmksiVariant__1004682915>;
+    mmksiVariantsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    var nextBlogCategoryId : Nat;
+    var nextBlogCommentId : Nat;
+    var nextBlogPostId : Nat;
+    var nextCommentLikeId : Nat;
+    var nextCommentReportId : Nat;
+    var nextCreditReqId : Nat;
+    var nextEventId : Nat;
+    var nextFusoImageId : Nat;
+    var nextFusoProductId : Nat;
+    var nextFusoSpecId : Nat;
+    var nextLeadId : Nat;
+    var nextLogoId : Nat;
+    var nextMediaId : Nat;
+    var nextMmksiAfterSaleImageId : Nat;
+    var nextMmksiColorId : Nat;
+    var nextMmksiFeatureImageId : Nat;
+    var nextMmksiFootnoteId : Nat;
+    var nextMmksiProductId : Nat;
+    var nextMmksiSpecId : Nat;
+    var nextMmksiVariantId : Nat;
+    var nextPromoId : Nat;
+    var nextSeoId : Nat;
+    var nextSliderId : Nat;
+    var nextSocialLinkId : Nat;
+    var nextTestimonialId : Nat;
+    var nextUserId : Nat;
+    var nextVisitorId : Nat;
+    promos : Map__605269027<Nat, Promo__1067175930>;
+    repliesByComment : Map__605269027<Nat, List__415060402<Nat>>;
+    var salesProfile : SalesProfile__868216018;
+    seoMetas : Map__605269027<Text, SeoMeta__431139565>;
+    siteLogos : Map__605269027<Nat, SiteLogo__841911715>;
+    var siteSettings : SiteSettings__816377695;
+    socialLinks : Map__605269027<Nat, SocialLink__836120343>;
+    testimonials : Map__605269027<Nat, Testimonial__619243436>;
+    users : Map__605269027<Nat, User__485098710>;
+    visitors : Map__605269027<Nat, Visitor__958570077>
+  };
+type Node__46230540<K, V> =
+  {#internal : Internal__8484328<K, V>; #leaf : Leaf__809889148<K, V>};
+type OldActor__170687386 = {};
+type OldActor__41060069 =
+  {
+    accessControlState : AccessControlState__677131320;
+    analyticsEvents : Map__605269027<Nat, AnalyticsEvent__83138002>;
+    blogByCategory : Map__605269027<Nat, List__415060402<Nat>>;
+    blogCategories : Map__605269027<Nat, BlogCategory__432997258>;
+    blogComments : Map__605269027<Nat, BlogComment__436101132>;
+    blogPosts : Map__605269027<Nat, BlogPost__850525728>;
+    commentLikes : Map__605269027<Nat, CommentLike__197646214>;
+    commentReports : Map__605269027<Nat, CommentReport__157762169>;
+    commentsByPost : Map__605269027<Nat, List__415060402<Nat>>;
+    creditRequirements : Map__605269027<Nat, CreditRequirement__9953404>;
+    var creditSettings : CreditSettings__874488090;
+    fusoByCategory : Map__605269027<Text, List__415060402<Nat>>;
+    fusoImages : Map__605269027<Nat, FusoImage__199336069>;
+    fusoImagesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoProducts : Map__605269027<Nat, FusoProduct__792223079>;
+    fusoSpecCells : Map__605269027<Nat, FusoSpecCell__907392255>;
+    fusoSpecCellsByRow : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecGroups : Map__605269027<Nat, FusoSpecGroup__1054657762>;
+    fusoSpecGroupsByTab : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecRows : Map__605269027<Nat, FusoSpecRow__242178323>;
+    fusoSpecRowsByGroup : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecTabs : Map__605269027<Nat, FusoSpecTab__650066542>;
+    fusoSpecTabsByVehicle : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoSpecs : Map__605269027<Nat, FusoSpec__444570479>;
+    var heroSettings : OldHeroSettings__60670861;
+    homepageSliders : Map__605269027<Nat, HomepageSlider__1072496825>;
+    leads : Map__605269027<Nat, OldLead__130811943>;
+    mediaAssets : Map__605269027<Nat, MediaAsset__154646195>;
+    mmksiAfterSaleImages :
+      Map__605269027<Nat, MmksiAfterSaleImage__1057777355>;
+    mmksiColors : Map__605269027<Nat, MmksiVariantColor__780607488>;
+    mmksiColorsByVariant : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiFeatureImages : Map__605269027<Nat, MmksiFeatureImage__200635573>;
+    mmksiFootnotes : Map__605269027<Nat, MmksiFootnote__923839751>;
+    mmksiFootnotesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiProducts : Map__605269027<Nat, MmksiProduct__183935742>;
+    mmksiSpecs : Map__605269027<Nat, MmksiSpec__265358181>;
+    mmksiSpecsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiVariants : Map__605269027<Nat, MmksiVariant__787671643>;
+    mmksiVariantsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    var nextBlogCategoryId : Nat;
+    var nextBlogCommentId : Nat;
+    var nextBlogPostId : Nat;
+    var nextCommentLikeId : Nat;
+    var nextCommentReportId : Nat;
+    var nextCreditReqId : Nat;
+    var nextEventId : Nat;
+    var nextFusoImageId : Nat;
+    var nextFusoProductId : Nat;
+    var nextFusoSpecCellId : Nat;
+    var nextFusoSpecGroupId : Nat;
+    var nextFusoSpecId : Nat;
+    var nextFusoSpecRowId : Nat;
+    var nextFusoSpecTabId : Nat;
+    var nextLeadId : Nat;
+    var nextLogoId : Nat;
+    var nextMediaId : Nat;
+    var nextMmksiAfterSaleImageId : Nat;
+    var nextMmksiColorId : Nat;
+    var nextMmksiFeatureImageId : Nat;
+    var nextMmksiFootnoteId : Nat;
+    var nextMmksiProductId : Nat;
+    var nextMmksiSpecId : Nat;
+    var nextMmksiVariantId : Nat;
+    var nextPromoId : Nat;
+    var nextSeoId : Nat;
+    var nextSliderId : Nat;
+    var nextSocialLinkId : Nat;
+    var nextTestimonialId : Nat;
+    var nextUserId : Nat;
+    var nextVisitorId : Nat;
+    promos : Map__605269027<Nat, Promo__701836721>;
+    repliesByComment : Map__605269027<Nat, List__415060402<Nat>>;
+    var salesProfile : SalesProfile__657984569;
+    seoMetas : Map__605269027<Text, SeoMeta__183652027>;
+    siteLogos : Map__605269027<Nat, SiteLogo__344711032>;
+    var siteSettings : SiteSettings__632854098;
+    socialLinks : Map__605269027<Nat, SocialLink__927200951>;
+    testimonials : Map__605269027<Nat, Testimonial__752863560>;
+    users : Map__605269027<Nat, User__556763779>;
+    vehicleSpecCells : Map__605269027<Text, VehicleSpecCell__1056036400>;
+    vehicleSpecCellsByRow : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecColumns : Map__605269027<Text, VehicleSpecColumn__297018892>;
+    vehicleSpecColumnsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecCounter : {var val : Nat};
+    vehicleSpecHeaders : Map__605269027<Text, VehicleSpecHeader__256733842>;
+    vehicleSpecHeadersByVehicle : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecRows : Map__605269027<Text, VehicleSpecRow__877492843>;
+    vehicleSpecRowsByTab : Map__605269027<Text, List__415060402<Text>>;
+    vehicleSpecTabs : Map__605269027<Text, VehicleSpecTab__504290214>;
+    vehicleSpecTabsByHeader : Map__605269027<Text, List__415060402<Text>>;
+    visitors : Map__605269027<Nat, Visitor__205816904>
+  };
+type OldActor__904726428 =
+  {
+    accessControlState : AccessControlState__224414087;
+    analyticsEvents : Map__605269027<Nat, AnalyticsEvent__598826665>;
+    blogByCategory : Map__605269027<Nat, List__415060402<Nat>>;
+    blogCategories : Map__605269027<Nat, BlogCategory__907205339>;
+    blogComments : Map__605269027<Nat, BlogComment__902624013>;
+    blogPosts : Map__605269027<Nat, BlogPost__755726026>;
+    commentLikes : Map__605269027<Nat, CommentLike__890486119>;
+    commentReports : Map__605269027<Nat, CommentReport__828991355>;
+    commentsByPost : Map__605269027<Nat, List__415060402<Nat>>;
+    creditRequirements : Map__605269027<Nat, CreditRequirement__929748987>;
+    var creditSettings : CreditSettings__828861786;
+    fusoByCategory : Map__605269027<Text, List__415060402<Nat>>;
+    fusoImages : Map__605269027<Nat, FusoImage__858772946>;
+    fusoImagesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    fusoProducts : Map__605269027<Nat, FusoProduct__558425992>;
+    fusoSpecs : Map__605269027<Nat, FusoSpec__449824219>;
+    var heroSettings : HeroSettings__256250361;
+    homepageSliders : Map__605269027<Nat, HomepageSlider__625505921>;
+    leads : Map__605269027<Nat, Lead__799066917>;
+    mediaAssets : Map__605269027<Nat, MediaAsset__691867815>;
+    mmksiAfterSaleImages :
+      Map__605269027<Nat, MmksiAfterSaleImage__577507283>;
+    mmksiColors : Map__605269027<Nat, MmksiVariantColor__50460941>;
+    mmksiColorsByVariant : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiFeatureImages : Map__605269027<Nat, MmksiFeatureImage__380850800>;
+    mmksiFootnotes : Map__605269027<Nat, MmksiFootnote__101750181>;
+    mmksiFootnotesByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiProducts : Map__605269027<Nat, MmksiProduct__102002508>;
+    mmksiSpecs : Map__605269027<Nat, MmksiSpec__332613696>;
+    mmksiSpecsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    mmksiVariants : Map__605269027<Nat, MmksiVariant__678764737>;
+    mmksiVariantsByProduct : Map__605269027<Nat, List__415060402<Nat>>;
+    var nextBlogCategoryId : Nat;
+    var nextBlogCommentId : Nat;
+    var nextBlogPostId : Nat;
+    var nextCommentLikeId : Nat;
+    var nextCommentReportId : Nat;
+    var nextCreditReqId : Nat;
+    var nextEventId : Nat;
+    var nextFusoImageId : Nat;
+    var nextFusoProductId : Nat;
+    var nextFusoSpecId : Nat;
+    var nextLeadId : Nat;
+    var nextLogoId : Nat;
+    var nextMediaId : Nat;
+    var nextMmksiAfterSaleImageId : Nat;
+    var nextMmksiColorId : Nat;
+    var nextMmksiFeatureImageId : Nat;
+    var nextMmksiFootnoteId : Nat;
+    var nextMmksiProductId : Nat;
+    var nextMmksiSpecId : Nat;
+    var nextMmksiVariantId : Nat;
+    var nextPromoId : Nat;
+    var nextSeoId : Nat;
+    var nextSliderId : Nat;
+    var nextSocialLinkId : Nat;
+    var nextTestimonialId : Nat;
+    var nextUserId : Nat;
+    var nextVisitorId : Nat;
+    promos : Map__605269027<Nat, Promo__128207069>;
+    repliesByComment : Map__605269027<Nat, List__415060402<Nat>>;
+    var salesProfile : SalesProfile__607860204;
+    seoMetas : Map__605269027<Text, SeoMeta__869524366>;
+    siteLogos : Map__605269027<Nat, SiteLogo__501019895>;
+    var siteSettings : SiteSettings__293195074;
+    socialLinks : Map__605269027<Nat, SocialLink__1006893890>;
+    testimonials : Map__605269027<Nat, Testimonial__341693769>;
+    users : Map__605269027<Nat, User__1033771869>;
+    visitors : Map__605269027<Nat, Visitor__741728980>
+  };
+type OldHeroSettings__60670861 =
+  {
+    fusoHeroId : ?Text;
+    fusoLightDutyHeroId : ?Text;
+    fusoMediumDutyHeroId : ?Text;
+    fusoTractorHeadHeroId : ?Text;
+    heroVideoId : ?Text;
+    mmksiCatalogHeroId : ?Text
+  };
+type OldLead__130811943 =
+  {
+    address : Text;
+    createdAt : Int;
+    dp : ?Nat;
+    email : Text;
+    id : Nat;
+    message : ?Text;
+    name : Text;
+    otr : ?Nat;
+    phone : Text;
+    source : LeadSource__474453672;
+    tenor : ?Nat;
+    vehicle : Text
+  };
+type Promo__1067175930 =
+  {
+    bannerId : ?Text;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    endDate : Int;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    startDate : Int;
+    title : Text;
+    updatedAt : Int
+  };
+type Promo__128207069 =
+  {
+    bannerId : ?Text;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    endDate : Int;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    startDate : Int;
+    title : Text;
+    updatedAt : Int
+  };
+type Promo__701836721 =
+  {
+    bannerId : ?Text;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    endDate : Int;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    startDate : Int;
+    title : Text;
+    updatedAt : Int
+  };
+type Promo__837182788 =
+  {
+    bannerId : ?Text;
+    createdAt : Int;
+    description : Text;
+    displayOrder : Nat;
+    endDate : Int;
+    id : Nat;
+    isActive : Bool;
+    slug : Text;
+    startDate : Int;
+    title : Text;
+    updatedAt : Int
+  };
+type SalesProfile__607860204 = {name : Text; photoId : ?Text};
+type SalesProfile__657984569 = {name : Text; photoId : ?Text};
+type SalesProfile__868216018 = {name : Text; photoId : ?Text};
+type SeoMeta__169312749 =
+  {
+    canonicalUrl : Text;
+    entityId : Nat;
+    entityType : Text;
+    id : Nat;
+    metaDescription : Text;
+    metaKeywords : Text;
+    metaTitle : Text;
+    ogImageId : ?Text
+  };
+type SeoMeta__183652027 =
+  {
+    canonicalUrl : Text;
+    entityId : Nat;
+    entityType : Text;
+    id : Nat;
+    metaDescription : Text;
+    metaKeywords : Text;
+    metaTitle : Text;
+    ogImageId : ?Text
+  };
+type SeoMeta__431139565 =
+  {
+    canonicalUrl : Text;
+    entityId : Nat;
+    entityType : Text;
+    id : Nat;
+    metaDescription : Text;
+    metaKeywords : Text;
+    metaTitle : Text;
+    ogImageId : ?Text
+  };
+type SeoMeta__869524366 =
+  {
+    canonicalUrl : Text;
+    entityId : Nat;
+    entityType : Text;
+    id : Nat;
+    metaDescription : Text;
+    metaKeywords : Text;
+    metaTitle : Text;
+    ogImageId : ?Text
+  };
+type SiteLogo__344711032 =
+  {id : Nat; logoType : LogoType__652855320; mediaId : ?Text};
+type SiteLogo__501019895 =
+  {id : Nat; logoType : LogoType__754022798; mediaId : ?Text};
+type SiteLogo__794371870 =
+  {id : Nat; logoType : LogoType__385310448; mediaId : ?Text};
+type SiteLogo__841911715 =
+  {id : Nat; logoType : LogoType__110119388; mediaId : ?Text};
+type SiteSettings__293195074 =
+  {
+    aboutDescription : Text;
+    aboutTitle : Text;
+    address : Text;
+    email : Text;
+    footerAbout : Text;
+    phone : Text;
+    runningText : Text;
+    siteName : Text;
+    whatsapp : Text;
+    workingHours : Text
+  };
+type SiteSettings__632854098 =
+  {
+    aboutDescription : Text;
+    aboutTitle : Text;
+    address : Text;
+    email : Text;
+    footerAbout : Text;
+    phone : Text;
+    runningText : Text;
+    siteName : Text;
+    whatsapp : Text;
+    workingHours : Text
+  };
+type SiteSettings__816377695 =
+  {
+    aboutDescription : Text;
+    aboutTitle : Text;
+    address : Text;
+    email : Text;
+    footerAbout : Text;
+    phone : Text;
+    runningText : Text;
+    siteName : Text;
+    whatsapp : Text;
+    workingHours : Text
+  };
+type SocialLink__1006893890 =
+  {id : Nat; platform : SocialPlatform__492140674; url : Text};
+type SocialLink__515012750 =
+  {id : Nat; platform : SocialPlatform__672120012; url : Text};
+type SocialLink__836120343 =
+  {id : Nat; platform : SocialPlatform__531410582; url : Text};
+type SocialLink__927200951 =
+  {id : Nat; platform : SocialPlatform__575378673; url : Text};
+type SocialPlatform__492140674 =
+  {#facebook; #instagram; #tiktok; #twitter; #youtube};
+type SocialPlatform__531410582 =
+  {#facebook; #instagram; #tiktok; #twitter; #youtube};
+type SocialPlatform__575378673 =
+  {#facebook; #instagram; #tiktok; #twitter; #youtube};
+type SocialPlatform__672120012 =
+  {#facebook; #instagram; #tiktok; #twitter; #youtube};
+type Testimonial__341693769 =
+  {
+    city : Text;
+    content : Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    photoId : ?Text;
+    purchaseDate : Text;
+    rating : Nat;
+    vehicle : Text
+  };
+type Testimonial__450159592 =
+  {
+    city : Text;
+    content : Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    photoId : ?Text;
+    purchaseDate : Text;
+    rating : Nat;
+    vehicle : Text
+  };
+type Testimonial__619243436 =
+  {
+    city : Text;
+    content : Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    photoId : ?Text;
+    purchaseDate : Text;
+    rating : Nat;
+    vehicle : Text
+  };
+type Testimonial__752863560 =
+  {
+    city : Text;
+    content : Text;
+    createdAt : Int;
+    displayOrder : Nat;
+    id : Nat;
+    isActive : Bool;
+    name : Text;
+    photoId : ?Text;
+    purchaseDate : Text;
+    rating : Nat;
+    vehicle : Text
+  };
+type UserRole__1073662873 = {#admin; #guest; #user};
+type UserRole__41952412 = {#admin; #super_admin};
+type UserRole__648899951 = {#admin; #super_admin};
+type UserRole__799093714 = {#admin; #super_admin};
+type UserRole__896421009 = {#admin; #super_admin};
+type User__1033771869 =
+  {createdAt : Int; id : Nat; principalId : Text; role : UserRole__648899951};
+type User__485098710 =
+  {createdAt : Int; id : Nat; principalId : Text; role : UserRole__799093714};
+type User__556763779 =
+  {createdAt : Int; id : Nat; principalId : Text; role : UserRole__896421009};
+type User__98118558 =
+  {createdAt : Int; id : Nat; principalId : Text; role : UserRole__41952412};
+type VehicleSpecCell__1056036400 =
+  {
+    colspan : Nat;
+    columnId : Text;
+    createdAt : Int;
+    id : Text;
+    rowId : Text;
+    value : Text
+  };
+type VehicleSpecCell__346207921 =
+  {
+    colspan : Nat;
+    columnId : Text;
+    createdAt : Int;
+    id : Text;
+    rowId : Text;
+    value : Text
+  };
+type VehicleSpecCell__834617157 =
+  {
+    colspan : Nat;
+    columnId : Text;
+    createdAt : Int;
+    id : Text;
+    rowId : Text;
+    value : Text
+  };
+type VehicleSpecColumn__297018892 =
+  {createdAt : Int; headerId : Text; id : Text; name : Text; sortOrder : Nat};
+type VehicleSpecColumn__584303290 =
+  {createdAt : Int; headerId : Text; id : Text; name : Text; sortOrder : Nat};
+type VehicleSpecColumn__748798381 =
+  {createdAt : Int; headerId : Text; id : Text; name : Text; sortOrder : Nat};
+type VehicleSpecHeader__256733842 =
+  {
+    createdAt : Int;
+    id : Text;
+    title : Text;
+    updatedAt : Int;
+    vehicleId : Text
+  };
+type VehicleSpecHeader__354140232 =
+  {
+    createdAt : Int;
+    id : Text;
+    title : Text;
+    updatedAt : Int;
+    vehicleId : Text
+  };
+type VehicleSpecHeader__961112689 =
+  {
+    createdAt : Int;
+    id : Text;
+    title : Text;
+    updatedAt : Int;
+    vehicleId : Text
+  };
+type VehicleSpecRow__649151854 =
+  {
+    createdAt : Int;
+    id : Text;
+    rowLabel : Text;
+    sortOrder : Nat;
+    tabId : Text
+  };
+type VehicleSpecRow__715873275 =
+  {
+    createdAt : Int;
+    id : Text;
+    rowLabel : Text;
+    sortOrder : Nat;
+    tabId : Text
+  };
+type VehicleSpecRow__877492843 =
+  {
+    createdAt : Int;
+    id : Text;
+    rowLabel : Text;
+    sortOrder : Nat;
+    tabId : Text
+  };
+type VehicleSpecTab__504290214 =
+  {
+    createdAt : Int;
+    headerId : Text;
+    id : Text;
+    isDefaultOpen : Bool;
+    name : Text;
+    sortOrder : Nat
+  };
+type VehicleSpecTab__64723426 =
+  {
+    createdAt : Int;
+    headerId : Text;
+    id : Text;
+    isDefaultOpen : Bool;
+    name : Text;
+    sortOrder : Nat
+  };
+type VehicleSpecTab__969313031 =
+  {
+    createdAt : Int;
+    headerId : Text;
+    id : Text;
+    isDefaultOpen : Bool;
+    name : Text;
+    sortOrder : Nat
+  };
+type Visitor__205816904 = {createdAt : Int; id : Nat; page : Text};
+type Visitor__570196765 = {createdAt : Int; id : Nat; page : Text};
+type Visitor__741728980 = {createdAt : Int; id : Nat; page : Text};
+type Visitor__958570077 = {createdAt : Int; id : Nat; page : Text};
+{
+  "20260520_000000_InitialState" : OldActor__170687386 -> NewActor__566393922;
+  "20260520_000001_AddSpecModules" :
+    (old : OldActor__904726428) -> NewActor__480007266;
+  "20260523_000000_AddPromoHeroAndLeadContext" :
+    (old : OldActor__41060069) -> NewActor__16827284
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__605269027<Principal, UserRole__1073662873>
+    };
+  stable analyticsEvents :
+    {
+      var root : Node__46230540<Nat, AnalyticsEvent__38019333>;
+      var size : Nat__490723111
+    };
+  stable blogByCategory :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable blogCategories :
+    {
+      var root : Node__46230540<Nat, BlogCategory__541533666>;
+      var size : Nat__490723111
+    };
+  stable blogComments :
+    {
+      var root : Node__46230540<Nat, BlogComment__899827503>;
+      var size : Nat__490723111
+    };
+  stable blogPosts :
+    {
+      var root : Node__46230540<Nat, BlogPost__72627970>;
+      var size : Nat__490723111
+    };
+  stable commentLikes :
+    {
+      var root : Node__46230540<Nat, CommentLike__1024178121>;
+      var size : Nat__490723111
+    };
+  stable commentReports :
+    {
+      var root : Node__46230540<Nat, CommentReport__745948056>;
+      var size : Nat__490723111
+    };
+  stable commentsByPost :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable creditRequirements :
+    {
+      var root : Node__46230540<Nat, CreditRequirement__171467519>;
+      var size : Nat__490723111
+    };
+  stable var creditSettings :
+    {
+      adminFee : Nat;
+      footnotes : [Text];
+      insuranceRate : Float;
+      interestRate : Float;
+      provisionRate : Float
+    };
+  stable fusoByCategory :
+    {
+      var root : Node__46230540<Text, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoImages :
+    {
+      var root : Node__46230540<Nat, FusoImage__97169545>;
+      var size : Nat__490723111
+    };
+  stable fusoImagesByProduct :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoProducts :
+    {
+      var root : Node__46230540<Nat, FusoProduct__235716932>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecCells :
+    {
+      var root : Node__46230540<Nat, FusoSpecCell__479994265>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecCellsByRow :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecGroups :
+    {
+      var root : Node__46230540<Nat, FusoSpecGroup__991403955>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecGroupsByTab :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecRows :
+    {
+      var root : Node__46230540<Nat, FusoSpecRow__497028562>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecRowsByGroup :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecTabs :
+    {
+      var root : Node__46230540<Nat, FusoSpecTab__418680051>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecTabsByVehicle :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable fusoSpecs :
+    {
+      var root : Node__46230540<Nat, FusoSpec__805204003>;
+      var size : Nat__490723111
+    };
+  stable var heroSettings :
+    {
+      fusoHeroId : ?Text;
+      fusoLightDutyHeroId : ?Text;
+      fusoMediumDutyHeroId : ?Text;
+      fusoTractorHeadHeroId : ?Text;
+      heroVideoId : ?Text;
+      mmksiCatalogHeroId : ?Text;
+      promoHeroImageUrl : ?Text
+    };
+  stable homepageSliders :
+    {
+      var root : Node__46230540<Nat, HomepageSlider__819710609>;
+      var size : Nat__490723111
+    };
+  stable leads :
+    {
+      var root : Node__46230540<Nat, Lead__531162083>;
+      var size : Nat__490723111
+    };
+  stable mediaAssets :
+    {
+      var root : Node__46230540<Nat, MediaAsset__587285550>;
+      var size : Nat__490723111
+    };
+  stable mmksiAfterSaleImages :
+    {
+      var root : Node__46230540<Nat, MmksiAfterSaleImage__836391278>;
+      var size : Nat__490723111
+    };
+  stable mmksiColors :
+    {
+      var root : Node__46230540<Nat, MmksiVariantColor__608894557>;
+      var size : Nat__490723111
+    };
+  stable mmksiColorsByVariant :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable mmksiFeatureImages :
+    {
+      var root : Node__46230540<Nat, MmksiFeatureImage__729609909>;
+      var size : Nat__490723111
+    };
+  stable mmksiFootnotes :
+    {
+      var root : Node__46230540<Nat, MmksiFootnote__667050395>;
+      var size : Nat__490723111
+    };
+  stable mmksiFootnotesByProduct :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable mmksiProducts :
+    {
+      var root : Node__46230540<Nat, MmksiProduct__1045237915>;
+      var size : Nat__490723111
+    };
+  stable mmksiSpecs :
+    {
+      var root : Node__46230540<Nat, MmksiSpec__1055753918>;
+      var size : Nat__490723111
+    };
+  stable mmksiSpecsByProduct :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable mmksiVariants :
+    {
+      var root : Node__46230540<Nat, MmksiVariant__329951996>;
+      var size : Nat__490723111
+    };
+  stable mmksiVariantsByProduct :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable var nextBlogCategoryId : Nat;
+  stable var nextBlogCommentId : Nat;
+  stable var nextBlogPostId : Nat;
+  stable var nextCommentLikeId : Nat;
+  stable var nextCommentReportId : Nat;
+  stable var nextCreditReqId : Nat;
+  stable var nextEventId : Nat;
+  stable var nextFusoImageId : Nat;
+  stable var nextFusoProductId : Nat;
+  stable var nextFusoSpecCellId : Nat;
+  stable var nextFusoSpecGroupId : Nat;
+  stable var nextFusoSpecId : Nat;
+  stable var nextFusoSpecRowId : Nat;
+  stable var nextFusoSpecTabId : Nat;
+  stable var nextLeadId : Nat;
+  stable var nextLogoId : Nat;
+  stable var nextMediaId : Nat;
+  stable var nextMmksiAfterSaleImageId : Nat;
+  stable var nextMmksiColorId : Nat;
+  stable var nextMmksiFeatureImageId : Nat;
+  stable var nextMmksiFootnoteId : Nat;
+  stable var nextMmksiProductId : Nat;
+  stable var nextMmksiSpecId : Nat;
+  stable var nextMmksiVariantId : Nat;
+  stable var nextPromoId : Nat;
+  stable var nextSeoId : Nat;
+  stable var nextSliderId : Nat;
+  stable var nextSocialLinkId : Nat;
+  stable var nextTestimonialId : Nat;
+  stable var nextUserId : Nat;
+  stable var nextVisitorId : Nat;
+  stable promos :
+    {
+      var root : Node__46230540<Nat, Promo__837182788>;
+      var size : Nat__490723111
+    };
+  stable repliesByComment :
+    {
+      var root : Node__46230540<Nat, List__415060402<Nat>>;
+      var size : Nat__490723111
+    };
+  stable var salesProfile : {name : Text; photoId : ?Text};
+  stable seoMetas :
+    {
+      var root : Node__46230540<Text, SeoMeta__169312749>;
+      var size : Nat__490723111
+    };
+  stable siteLogos :
+    {
+      var root : Node__46230540<Nat, SiteLogo__794371870>;
+      var size : Nat__490723111
+    };
+  stable var siteSettings :
+    {
+      aboutDescription : Text;
+      aboutTitle : Text;
+      address : Text;
+      email : Text;
+      footerAbout : Text;
+      phone : Text;
+      runningText : Text;
+      siteName : Text;
+      whatsapp : Text;
+      workingHours : Text
+    };
+  stable socialLinks :
+    {
+      var root : Node__46230540<Nat, SocialLink__515012750>;
+      var size : Nat__490723111
+    };
+  stable testimonials :
+    {
+      var root : Node__46230540<Nat, Testimonial__450159592>;
+      var size : Nat__490723111
+    };
+  stable users :
+    {
+      var root : Node__46230540<Nat, User__98118558>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecCells :
+    {
+      var root : Node__46230540<Text, VehicleSpecCell__346207921>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecCellsByRow :
+    {
+      var root : Node__46230540<Text, List__415060402<Text>>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecColumns :
+    {
+      var root : Node__46230540<Text, VehicleSpecColumn__584303290>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecColumnsByHeader :
+    {
+      var root : Node__46230540<Text, List__415060402<Text>>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecCounter : {var val : Nat};
+  stable vehicleSpecHeaders :
+    {
+      var root : Node__46230540<Text, VehicleSpecHeader__354140232>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecHeadersByVehicle :
+    {
+      var root : Node__46230540<Text, List__415060402<Text>>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecRows :
+    {
+      var root : Node__46230540<Text, VehicleSpecRow__715873275>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecRowsByTab :
+    {
+      var root : Node__46230540<Text, List__415060402<Text>>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecTabs :
+    {
+      var root : Node__46230540<Text, VehicleSpecTab__969313031>;
+      var size : Nat__490723111
+    };
+  stable vehicleSpecTabsByHeader :
+    {
+      var root : Node__46230540<Text, List__415060402<Text>>;
+      var size : Nat__490723111
+    };
+  stable visitors :
+    {
+      var root : Node__46230540<Nat, Visitor__570196765>;
+      var size : Nat__490723111
+    }
+};
